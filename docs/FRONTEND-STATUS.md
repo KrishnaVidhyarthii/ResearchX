@@ -1,12 +1,12 @@
 # Frontend Status and Acceptance Checklist
 
-Status reflects the current consolidated React/Vite frontend and the live API integration branch. Checkboxes remain open where behaviour has not been fully tested.
+Status reflects the current consolidated v8 baseline. Checkboxes are intentionally not marked complete where behaviour has not been fully tested.
 
 ## Present in the current baseline
 
 - [x] Landing page and workspace source consolidated from the latest cumulative version
 - [x] Sidebar collapse and reopen controls
-- [x] New chat and live research session flow
+- [x] New chat and simulated research session flow
 - [x] Recent conversations and history search UI
 - [x] Research/Web mode and model preference controls
 - [x] PDF file selection and in-session browser preview
@@ -31,16 +31,13 @@ Status reflects the current consolidated React/Vite frontend and the live API in
 - [ ] Add export validation and report formatting tests
 - [ ] Test desktop, tablet, and mobile layouts
 
-## Live API integration added on the API branch
+## Not implemented until the final API phase
 
-- [x] FastAPI service with health and research endpoints
-- [x] Tavily multi-query web retrieval
-- [x] Gemini search planning and source-grounded report synthesis
-- [x] Live source references rendered in the Sources tab and report
-- [x] ReportLab PDF export endpoint and workspace download action
+- [ ] Live multi-source web search and retrieval
 - [ ] Automatic paper/PDF text extraction and OCR
-- [ ] Independent source authentication and factual verification
-- [ ] Citation support validation against source passages
+- [ ] AI findings and insight extraction
+- [ ] Automated cross-verification and contradiction detection
+- [ ] Verified inline citations and source references
 
 ## Known limitation
 
@@ -51,6 +48,3 @@ The current PDF viewer uses `URL.createObjectURL()` for a selected file. Such UR
 - Each stage occupies its own full-width row with a connected timeline rail.
 - Completed, active and queued stages have distinct timeline markers.
 - Responsive spacing is included; existing research stage logic and content are unchanged.
-
-
-The live backend is in `backend/`. It is intentionally separate from the root React/Vite application. The `feature/live-research-integration` branch adds the adapter without replacing the existing workspace or its offline demo module.
