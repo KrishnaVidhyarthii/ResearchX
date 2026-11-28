@@ -12,16 +12,6 @@
 ╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝     ╚═╝  ╚═╝
 </pre>
 
-### Team Members:
-- Kabir Chirag Muni: 2392608023
-- Mantena Mourya Raghava Varma: 2392608115
-- Chandan Ganta:2392608118
-- Krishna Vidyarthi:
-- Shaswat Vibhu:239260830
-- Karthik Swamy:23926036
-
-- **Note: External AI agent APIs (such as Gemini) are currently disabled to avoid paid API charges. For now, please test the platform using the 5 sample prompts provided below the prompt box on the main page.**
-
 ### From a question to a clearer understanding.
 
 **An agent-based research workspace designed to discover, analyse, verify and synthesise information.**
@@ -39,6 +29,16 @@
 </div>
 
 ---
+### Team Members:
+- Kabir Chirag Muni: 2392608023
+- Mantena Mourya Raghava Varma: 2392608115
+- Chandan Ganta:2392608118
+- Krishna Vidyarthi:
+- Shaswat Vibhu:239260830
+- Karthik Swamy:23926036
+
+- **Note: External AI agent APIs (such as Gemini) are currently disabled to avoid paid API charges. For now, please test the platform using the 5 sample prompts provided below the prompt box on the main page.**
+
 
 ## Contents
 
