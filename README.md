@@ -40,6 +40,9 @@
  
  **Note: External AI agent APIs (such as Gemini) are currently disabled to avoid paid API charges. For now, please test the platform using the 5 sample prompts provided below the prompt box on the main page.**
 
+ ## Link to the Website:
+ https://researchxskillissue-kappa.vercel.app
+
 
 ## Contents
 
