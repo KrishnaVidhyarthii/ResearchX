@@ -159,53 +159,6 @@ A focused workspace with a prompt composer, research modes, capability starters 
 | **Lucide React** | Interface icons |
 | **GitHub Actions** | Automated GitHub Pages build and deployment |
 
-## 🚀 Getting started
-
-### Prerequisites
-
-- Node.js (22 recommended)
-- npm
-- Git
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/KrishnaVidhyarthii/ResearchX.git
-cd ResearchX
-```
-
-### 2. Move into the frontend directory
-
-```bash
-cd frontend
-```
-
-### 3. Install dependencies
-
-```bash
-npm install
-```
-
-### 4. Start the development server
-
-```bash
-npm run dev
-```
-
-Vite will print the local development URL in your terminal (normally `http://localhost:5173`).
-
-### 5. Create a production build
-
-```bash
-npm run build
-```
-
-### 6. Preview the production build
-
-```bash
-npm run preview
-```
-
 ## 📁 Project structure
 
 ```text
