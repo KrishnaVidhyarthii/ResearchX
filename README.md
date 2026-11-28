@@ -12,7 +12,7 @@
 ╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝     ╚═╝  ╚═╝
 </pre>
 
-## Team Members:
+### Team Members:
 - Kabir Chirag Muni: 2392608023
 - Mantena Mourya Raghava Varma: 2392608115
 - Chandan Ganta:2392608118
