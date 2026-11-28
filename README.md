@@ -42,6 +42,8 @@
 
  ## Link to the Website:
  https://researchxskillissue-kappa.vercel.app
+ ## Presentation Link:
+ https://docs.google.com/presentation/d/1NIT9fxNcuUaKYjx5yY9GNq8FU9hzX49Q/edit?slide=id.p1#slide=id.p1
 
 
 ## Contents
