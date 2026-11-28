@@ -37,7 +37,8 @@
 - Shaswat Vibhu:239260830
 - Karthik Swamy:23926036
 
-- **Note: External AI agent APIs (such as Gemini) are currently disabled to avoid paid API charges. For now, please test the platform using the 5 sample prompts provided below the prompt box on the main page.**
+ 
+ **Note: External AI agent APIs (such as Gemini) are currently disabled to avoid paid API charges. For now, please test the platform using the 5 sample prompts provided below the prompt box on the main page.**
 
 
 ## Contents
