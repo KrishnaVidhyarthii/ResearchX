@@ -12,13 +12,13 @@
 ╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝     ╚═╝  ╚═╝
 </pre>
 
-## TEAM 6-SKILL ISSUE MEMBERS
-1. KABIR MUNI
-2. MANTENA MOURYA RAGHAVA VARMA
-3. CHANDAN GANTA
-4. KRISHNA VIDHYARTHI
-5. SHASWAT VIBHU
-6. KARTHIK SWAMY
+## Team Members:
+Kabir Chirag Muni: 2392608023
+Mantena Mourya Raghava Varma: 2392608115
+Chandan Ganta:2392608118
+Krishna Vidyarthi:
+Shaswat Vibhu:239260830
+Karthik Swamy:23926036
 
 ### From a question to a clearer understanding.
 
