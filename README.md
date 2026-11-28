@@ -165,14 +165,6 @@ A focused workspace with a prompt composer, research modes, capability starters 
 | **Lucide React** | Interface icons |
 | **GitHub Actions** | Automated GitHub Pages build and deployment |
 
-## 🚀 Getting started
-
-### Prerequisites
-
-- Node.js (22 recommended)
-- npm
-- Git
-
 ## 📁 Project structure
 
 ```text
