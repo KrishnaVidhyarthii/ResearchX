@@ -12,6 +12,14 @@
 ╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝     ╚═╝  ╚═╝
 </pre>
 
+## TEAM 6-SKILL ISSUE MEMBERS
+1. KABIR MUNI
+2. MANTENA MOURYA RAGHAVA VARMA
+3. CHANDAN GANTA
+4. KRISHNA VIDHYARTHI
+5. SHASWAT VIBHU
+6. KARTHIK SWAMY
+
 ### From a question to a clearer understanding.
 
 **An agent-based research workspace designed to discover, analyse, verify and synthesise information.**
